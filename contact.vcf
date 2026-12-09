@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Surname;Your;;;
+FN:Your Name
+ORG:University Name
+TITLE:PhD Student in Ecology
+EMAIL;TYPE=INTERNET:you@example.com
+URL:https://victorconde-e.github.io
+NOTE:Met at BES Annual Meeting 2026
+END:VCARD
